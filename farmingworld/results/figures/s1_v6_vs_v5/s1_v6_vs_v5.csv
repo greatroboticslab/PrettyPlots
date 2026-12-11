@@ -1,0 +1,11 @@
+# typed in the original script from the run notes, not recomputed here
+row,v5,v6
+tomatoes picked,11441,12237
+seconds a tomato,3.7712,3.9739
+left: arm could not reach,1108,533
+left: dropped on a re-plan,204,632
+left: no stand beyond far leaves,467,484
+left: knees in the leaves,853,178
+left: reach timed out,153,107
+"left: no stand, other",156,147
+left: other,18,82

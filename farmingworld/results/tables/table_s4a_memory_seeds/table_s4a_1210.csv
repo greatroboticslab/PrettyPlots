@@ -1,0 +1,8 @@
+# typed in the original script from the run notes, not recomputed here
+memory_type,accuracy_without_memory,accuracy_with_memory,rationale
+"Short-term
+(plants seen minutes ago)",54.6%,76.6%,"The robot can no longer see these plants. Without memory it can only guess, close to a coin flip. With memory it reads the notes it wrote a few minutes earlier. The gain is 22.0 points on average (17.7 to 25.1 on the 3 seeds). The hand-written rule gets 79.3%, so memory is 2.7 points under it."
+"Long-term
+(plants seen the day before)",54.4%,79.7%,"The same across two farm days: the notes from the day before tell it which plants to come back to. The gain is 25.3 points on average (22.9 to 28.5 on the 3 seeds). The hand-written rule gets 85.6%, so memory is 5.9 points under it."
+"Control
+(plants never seen)",52.0%,51.0%,"Nothing to remember, so memory should not help, and it does not. Both are near always guessing the most common answer (54.5%). This shows the memory model is not getting the answer some other way."

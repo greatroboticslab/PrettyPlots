@@ -1,0 +1,15 @@
+table,predictor,seeds,s_saved_per_job_mean,s_saved_per_job_min,s_saved_per_job_max,fruit_missed_pct_mean,fruit_missed_pct_min,fruit_missed_pct_max,fruit_missed_mean
+last,no memory,3,455.27,414.63,482.04,12.5,10.32,14.07,942.0
+last,learned memory,3,405.23,384.02,430.68,7.43,6.18,8.16,562.67
+last,simple rule,3,382.99,364.82,407.98,4.05,3.77,4.21,306.0
+last,knows the fruit,3,338.31,323.25,357.83,0.0,0.0,0.0,0.0
+last,ref: L common answer,3,21.4,19.26,22.91,1.66,1.6,1.73,125.0
+last,ref: visit every face,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+last,ref: teacher's labels,3,370.61,356.42,390.75,0.0,0.0,0.0,0.0
+first,no memory,3,588.83,528.24,619.41,36.27,33.75,38.01,2733.33
+first,learned memory,3,473.09,452.87,504.86,18.37,15.13,21.84,1387.67
+first,simple rule,3,538.95,500.26,583.3,21.54,21.01,21.94,1624.67
+first,knows the fruit,3,338.31,323.25,357.83,0.0,0.0,0.0,0.0
+first,ref: L common answer,3,100.06,85.14,110.18,7.34,6.9,7.96,553.67
+first,ref: visit every face,3,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+first,ref: teacher's labels,3,370.61,356.42,390.75,0.0,0.0,0.0,0.0

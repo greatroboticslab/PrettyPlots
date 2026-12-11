@@ -1,4 +1,4 @@
-"""S2 first round redrawn in the older Science Robotics style (12-10). Test of Zhang's reference.
+"""S2 first round redrawn in the older Science Robotics style (12-10). Test of a reference style.
 Data: figures_paper1/s2_per_plot_1210.csv, read from the cluster runs folder ({s1_v5,s1_v6,s2_marg,s2_min45,s2_both}_tom40_1210)
 (run_N.jsonl, picked and seconds per plot); the per-setup sums were checked against 11,441 / 12,237 / 12,472 / 12,965 / 13,231.
 Patterns taken from our private notes on older journal figures (not in this repo): one color = one method in every panel, labels on the data,

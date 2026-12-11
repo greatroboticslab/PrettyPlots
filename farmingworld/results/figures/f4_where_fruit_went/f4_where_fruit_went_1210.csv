@@ -1,0 +1,5 @@
+setting,picked,planner_skipped,no_stand,dropped_on_replan,arm_gave_up,other,note
+v5,11441,1961,623,204,153,18,run s1_v5_tom40_1210 start jitter 0 plots 1 to 40 (14400 tomatoes); planner_skipped = arm could not reach 1108 + knees in leaves 853
+v6,12237,711,631,632,107,82,run s1_v6_tom40_1210; planner_skipped = arm could not reach 533 + knees in leaves 178
+0.45 m stands,13231,346,493,147,128,55,run s2_both_tom40_1210
+0.47 m stands,12986,404,535,282,133,60,run s2_m47_tom40_1210

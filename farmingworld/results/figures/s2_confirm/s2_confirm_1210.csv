@@ -1,0 +1,15 @@
+# typed in the original script from the run notes, not recomputed here
+# the script does not read this file: the same numbers are also typed into its labels and captions
+setting,run,picked_pct,sec_per_tomato,hard_plots_label,fall_note
+v6 + both,start 0,91.88,4.154,5,
+v6 + both,start 1,91.31,4.173,7,"a dog fell, plot 18"
+v6 + both,start 2,91.28,4.181,5,
+v6 + both,start 3,91.43,4.113,5,
+v6 + both,start 4,91.41,4.153,?,"a dog fell, plot 21"
+v6 + both,start 5,91.24,4.112,9,
+v6 + both,fresh plots 41 to 80,90.84,3.989,"both 4, v6 9",
+v6,start 0,84.98,3.974,,
+v6,fresh plots 41 to 80,85.01,3.934,,
+v5,"five start jitters, band low",79.0,3.772,,
+v5,"five start jitters, band high",79.5,3.830,,
+v5,fresh plots 41 to 80,78.8,3.826,,

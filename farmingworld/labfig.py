@@ -1,4 +1,4 @@
-"""Lab figure style (12-04, set up at Dr. Zhang's ask: black and white, clean, professional; the standard for our
+"""Lab figure style (12-04, set up at the lab director's ask: black and white, clean, professional; the standard for our
 paper diagrams). Import it from any diagram script:
 
     sys.path.insert(0, "<the folder that holds labfig.py>"); import labfig as lf

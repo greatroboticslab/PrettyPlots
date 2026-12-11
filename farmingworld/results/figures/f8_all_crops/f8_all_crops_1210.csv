@@ -1,0 +1,13 @@
+arm,v6_picked,v6_total,setting,picked,diff_per_plot,two_se_per_plot,hard_plots,v6_hard_plots,note
+Standard tower,3594,5069,0.45 m,3347,-24.7,16.3,3,2,fails the written rule
+Standard tower,3594,5069,0.47 m,3493,-10.1,32.8,3,2,
+Turned tower,3613,5069,0.45 m,3577,-3.6,22.8,3,3,
+Turned tower,3613,5069,0.47 m,3577,-3.6,22.8,3,3,identical to 0.45 m on every plot
+Cucumber,881,1206,0.45 m,931,5.0,4.1,5,4,
+Cucumber,881,1206,0.47 m,918,3.7,4.0,2,4,
+Cherry tomato,2165,3578,0.45 m,1986,-17.9,52.0,1,0,
+Cherry tomato,2165,3578,0.47 m,1881,-28.4,62.4,1,0,
+Pepper,559,1671,0.45 m,580,2.1,1.7,0,3,
+Pepper,559,1671,0.47 m,584,2.5,1.8,3,3,
+Strawberry,0,2100,0.45 m,0,0,0,,,no fruit picked in any setting (no stand: height)
+Strawberry,0,2100,0.47 m,0,0,0,,,no fruit picked in any setting (no stand: height)

@@ -1,0 +1,21 @@
+panel,setting,item,value,low,high,note
+falls,v5,dog falls in 200 jitter plot-runs,1,0.01,2.75,12-08 record; exact 95 percent range (Clopper-Pearson)
+falls,v6,dog falls in 200 jitter plot-runs,1,0.01,2.75,jitter 4 plot 35 (dog B at 1089.6 s)
+falls,candidate,dog falls in 200 jitter plot-runs,2,0.12,3.57,jitter 1 plot 18 (dog A 432.3 s) and jitter 4 plot 21 (dog C 978.7 s)
+hits,v6,start 1,6,,,
+hits,v6,start 2,6,,,
+hits,v6,start 3,5,,,
+hits,v6,start 4,5,,,
+hits,v6,start 5,3,,,
+hits,candidate,start 1,7,,,
+hits,candidate,start 2,5,,,
+hits,candidate,start 3,5,,,
+hits,candidate,start 4,8,,,
+hits,candidate,start 5,9,,,
+hits,v5,five start jitters range,6,,12,12-08 record: 6 to 12 of 40 plots in the five jitters
+falls,m47,dog falls in 200 jitter plot-runs,0,0.0,1.83,jobs 90317 to 90321; no FELL line in any task log
+hits,m47,start 1,7,,,
+hits,m47,start 2,8,,,
+hits,m47,start 3,0,,,
+hits,m47,start 4,6,,,
+hits,m47,start 5,6,,,

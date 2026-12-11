@@ -1,0 +1,7 @@
+# typed in the original script from the run notes, not recomputed here
+setting,tomatoes_picked,seconds_a_tomato
+v5,11441,3.771
+v6,12237,3.974
+v6 + half margins,12472,3.959
+v6 + stand 0.45 m,12965,4.163
+v6 + both,13231,4.154

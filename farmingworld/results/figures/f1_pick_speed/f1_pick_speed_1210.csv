@@ -1,0 +1,25 @@
+setting,batch,picked_pct,sec_per_tomato,dog_falls,hard_plots,note
+v5,start 0 to 5 band low,79.0,3.772,,,12-08 record: five start jitters 79.0 to 79.5 and 3.77 to 3.83 s
+v5,start 0 to 5 band high,79.5,3.830,,,
+v5,fresh plots 41 to 80,78.8,3.826,,,
+v6,start 0,84.98,3.974,0,6,first round plots 1 to 40
+v6,start 1,84.99,3.938,0,6,
+v6,start 2,84.87,3.959,0,6,
+v6,start 3,84.82,4.039,0,5,
+v6,start 4,84.93,4.126,1,5,dog B fell at 1089.6 s on plot 35
+v6,start 5,84.88,3.928,0,3,
+v6,fresh plots 41 to 80,85.01,3.934,0,9,
+candidate,start 0,91.88,4.154,0,5,first round plots 1 to 40
+candidate,start 1,91.31,4.173,1,7,dog A fell at 432.3 s on plot 18
+candidate,start 2,91.28,4.181,0,5,
+candidate,start 3,91.43,4.113,0,5,
+candidate,start 4,91.42,4.147,1,8,dog C fell at 978.7 s on plot 21
+candidate,start 5,91.24,4.112,0,9,
+candidate,fresh plots 41 to 80,90.84,3.989,0,4,
+m47,start 0,90.18,4.070,0,7,first round plots 1 to 40
+m47,start 1,90.33,4.162,0,7,jobs 90317 to 90321 (plot 2 of start 5 rerun as 90357)
+m47,start 2,90.24,4.105,0,8,jobs 90317 to 90321 (plot 2 of start 5 rerun as 90357)
+m47,start 3,90.56,3.999,0,0,jobs 90317 to 90321 (plot 2 of start 5 rerun as 90357)
+m47,start 4,90.58,3.991,0,6,jobs 90317 to 90321 (plot 2 of start 5 rerun as 90357)
+m47,start 5,90.24,4.013,0,6,jobs 90317 to 90321 (plot 2 of start 5 rerun as 90357)
+m47,fresh plots 41 to 80,89.58,4.125,0,4,job 90322; v6 fresh 85.01

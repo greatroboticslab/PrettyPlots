@@ -1,0 +1,6 @@
+setting,picked_of_14409,paired_per_plot_vs_v6,two_se,falls_humanoid_dog,runs_wait_over_600s,longest_wait_s,rationale
+v6 (base),8677,,,0 / 0,0,290,Reference
+0.45 m stands,7688,-24.7,,0 / 0,14,2377,"14 runs stall, nothing ends the wait"
+0.47 m stands,7531,-28.6,,0 / 0,14,2377,"14 runs stall, nothing ends the wait"
+0.45 m + posture search,9733,26.4,2.9,0 / 0,0,285,"Body tries other postures, stalls gone, beats v6"
+0.47 m + posture search,9567,22.2,2.2,0 / 0,0,146,"Same fix, beats v6, shortest waits"

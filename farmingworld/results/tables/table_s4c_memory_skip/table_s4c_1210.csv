@@ -1,0 +1,6 @@
+# typed in the original script from the run notes, not recomputed here
+test,no_memory_pct,no_memory_seed_range,with_memory_pct,with_memory_seed_range,rule_pct,rule_seed_range,rationale
+"Decide at the last moment
+(the usual case)",12.5,10.3 to 14.1,7.4,6.2 to 8.2,4.1,3.8 to 4.2,"Memory misses 5.1 points less fruit than no memory (12.5% to 7.4%). It saves 405 s a job and no memory saves 455 s, because part of what no memory saves comes from skipping plants that still had fruit. The hand-written rule misses least here, 4.1%, and saves 383 s."
+"Decide 8 plants ahead
+(the harder case)",36.3,33.8 to 38.0,18.4,15.1 to 21.8,21.5,21.0 to 21.9,"Memory misses 17.9 points less fruit than no memory (36.3% to 18.4%), and about 3 points less than the hand-written rule, though the seed ranges overlap a little. Time saved a job: 473 s with memory, 589 s no memory, 539 s rule."

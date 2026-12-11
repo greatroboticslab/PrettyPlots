@@ -5,7 +5,7 @@ mujoco_master.py (the MuJoCo side alone, no farm: assets, check, plot, still, ru
 slurm/mujoco/*.sbatch (the cluster calls the same master script), team_run.py (the planner and team stand-alone)."""
 import os
 import sys
-sys.path.insert(0, os.path.join(os.path.dirname(os.path.abspath(__file__)), ".."))
+sys.path.insert(0, next(p for p in (os.path.join(os.path.dirname(os.path.abspath(__file__)), *[".."] * k) for k in range(6)) if os.path.isfile(os.path.join(p, "labfig.py"))))  # nearest folder at or above this script that holds labfig.py
 import labfig as lf  # noqa: E402
 
 fig, ax = lf.canvas(7.2, 4.6, 100, 66)

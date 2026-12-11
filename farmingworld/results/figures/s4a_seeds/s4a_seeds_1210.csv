@@ -1,0 +1,14 @@
+# typed in the original script from the run notes, not recomputed here
+model,group,seed_0,seed_1,seed_2
+No memory,never seen,52.8,51.9,51.2
+No memory,seen minutes ago,56.3,53.5,54.0
+No memory,seen a day ago,55.7,52.7,54.7
+No memory,in view,85.3,86.1,86.5
+Learned memory,never seen,52.5,49.1,51.3
+Learned memory,seen minutes ago,79.4,78.5,71.8
+Learned memory,seen a day ago,80.2,81.2,77.6
+Learned memory,in view,88.3,88.6,88.1
+Simple rule,never seen,54.5,57.1,51.9
+Simple rule,seen minutes ago,79.3,79.4,79.3
+Simple rule,seen a day ago,84.9,88.0,83.8
+Simple rule,in view,95.8,95.8,95.5
