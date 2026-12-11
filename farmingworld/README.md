@@ -6,6 +6,8 @@ Date: 2026-12-11.
 
 Status: the numbers come from the runs of 2026-12-10 to 2026-12-11. The final robot setting is not frozen yet, so numbers and captions may still change.
 
+Code: the 0.45 m and 0.47 m stand settings and the posture search used in these results are the options FW_RESTAND_MIN and FW_POSTURE_SEARCH of the farmingmujoco repo (added on 2026-12-11, both off by default). The runs on the cluster used a private copy of the same code.
+
 Earlier items: the items marked 2026-12-04 in the tables below come from the earlier memory paper work (memory test v2), before the runs of 2026-12-10 and 2026-12-11. They show the team model with the job notebook as it stood on 2026-12-04, and their numbers come from one training seed and, for some charts, from pilot runs. They are kept as a record of how the memory design was reached. They were not rerun on the later settings, and where the same measure was repeated later (s4a_seeds and table_s4a_memory_seeds, three seeds) the later numbers are the ones to cite. design_1210 is separate: a system design diagram from 2026-12-10, close to fig1_system, with the planned parts drawn dashed.
 
 ## Tree
