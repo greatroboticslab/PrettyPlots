@@ -1,0 +1,8 @@
+# typed in the original script from the run notes, not recomputed here
+# the script does not read this file: the same numbers are typed into its drawing text
+measure,setting,value_pct,jobs
+plants seen minutes ago,with memory,79.4,36 held-out jobs of 240 (one training seed)
+plants seen a day ago,with memory,80.2,36 held-out jobs of 240 (one training seed)
+plants seen minutes ago or a day ago,without memory (typed as about 56%),56,36 held-out jobs of 240 (one training seed)
+plants in view,without z (raw state only),78.9,pilot held-out jobs
+plants in view,with z,71.2,pilot held-out jobs

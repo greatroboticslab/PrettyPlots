@@ -1,0 +1,12 @@
+# typed in the original script from the run notes, not recomputed here
+# labels right (%); the plain guess line 55.2 is still typed in the script
+input,net,held_out_in_view,trained_never_seen
+raw state (what the probes had),linear,76.7,56.4
+raw state (what the probes had),64 units,77.5,57.0
+raw state (what the probes had),256 x 2,82.4,78.7
+encoder summary only,linear,59.6,57.8
+encoder summary only,64 units,59.4,59.3
+encoder summary only,256 x 2,60.3,63.2
+raw state + encoder summary (what the team model had),linear,75.9,62.9
+raw state + encoder summary (what the team model had),64 units,76.5,64.7
+raw state + encoder summary (what the team model had),256 x 2,75.8,66.0

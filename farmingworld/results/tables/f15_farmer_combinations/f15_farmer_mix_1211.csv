@@ -1,0 +1,8 @@
+farmer,system,tomato,cherry tomato,cucumber,pepper,strawberry,lettuce tower,note
+Strawberry only,field raised bed,0,0,0,0,100,0,standard spring strawberry farm
+Cucumber only,high tunnel trellis,0,0,100,0,0,0,advisor's cucumber only farmer
+Field tomato and pepper,field rows,70,10,0,20,0,0,fresh market tomato farm with peppers
+High tunnel tomato and cucumber,high tunnel,50,20,30,0,0,0,typical cost share tunnel crops
+High tunnel everything,high tunnel,30,15,25,15,15,0,advisor's high tunnel only farmer
+Diversified market farm,mostly field,25,15,15,20,15,10,small market or CSA grower
+Tower greens,tower,0,0,0,0,15,85,tower lettuce with some strawberry

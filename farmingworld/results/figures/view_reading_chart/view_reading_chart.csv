@@ -1,0 +1,14 @@
+# typed in the original script from the run notes, not recomputed here
+# held-out 'in view' ahead labels guessed right (%), 1,819 labels from six held-out pilot jobs; rows drawn top to bottom
+label,value,kind
+"plain guess, no memory (L)",51.2,reference
+"team model, no memory",67.5,team
+"team model, short memory (4.8 s)",69.8,team
+"team model, no memory, early stopping",68.2,team
+"  + half of each batch ends at a stop",71.2,team
+"  + no encoder summary (raw state only)",78.9,team
+"plain linear model, one step",76.7,plain
+"small network (64), one step",77.5,plain
+"network (256 x 2), one step",82.4,plain
+"reading the view slots, direction guessed",79.7,reference
+"reading the view slots, direction known",93.2,reference

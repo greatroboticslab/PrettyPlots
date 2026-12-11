@@ -1,0 +1,7 @@
+# typed in the original script from the run notes, not recomputed here
+# labels where the asked face's line is written or read (%), 40 pilot jobs
+series,plant seen minutes ago,plant seen a day ago
+line written before the window (the most it can read),63.9,95.9
+"read, first notebook (16 most recent + 16 nearest the robot)",3.0,0.1
+"read, 16 face slots: nearest faces in a straight line",12.3,30.2
+"read, 24 face slots: faces along the robot's aisle (new)",63.9,95.9

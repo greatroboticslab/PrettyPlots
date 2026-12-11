@@ -1,0 +1,19 @@
+crop,setting,picked,fruit,runs,source
+tomato,v6,12237,14400,40 plots x 2400 s,s1_v6_tom40_1210
+tomato,0.45 m + search,13231,14400,40 plots x 2400 s,s3p_p45_tom40_1211
+tomato,0.47 m + search,12986,14400,40 plots x 2400 s,s3p_p47_tom40_1211
+cherry tomato,v6,8677,14409,40 plots x 2400 s,s3c2_v6_cherry_tomato_1210
+cherry tomato,0.45 m + search,9733,14409,40 plots x 2400 s,s3p cherry 91271
+cherry tomato,0.47 m + search,9567,14409,40 plots x 2400 s,s3p cherry 91272
+cucumber,v6,881,1206,10 plots x 2400 s,s3c2_v6_cucumber_1210
+cucumber,0.45 m + search,931,1206,10 plots x 2400 s,s3p_p45_cucumber_1211
+cucumber,0.47 m + search,918,1206,10 plots x 2400 s,s3p_p47_cucumber_1211
+pepper,v6,559,1671,10 plots x 2400 s,s3c2_v6_pepper_1210
+pepper,0.45 m + search,580,1671,10 plots x 2400 s,s3p_p45_pepper_1211
+pepper,0.47 m + search,584,1671,10 plots x 2400 s,s3p_p47_pepper_1211
+strawberry,v6,0,2100,10 plots x 2400 s,s3c2_v6_strawberry_1210
+strawberry,0.45 m + search,0,2100,10 plots x 2400 s,s3p_p45_strawberry_1211
+strawberry,0.47 m + search,0,2100,10 plots x 2400 s,s3p_p47_strawberry_1211
+lettuce tower,v6,3594,5069,10 plots x 2400 s standard tower,s3c2_v6_tw_std_1210
+lettuce tower,0.45 m + search,3347,5069,10 plots x 2400 s standard tower,s3p_p45_tw_std_2400_1211
+lettuce tower,0.47 m + search,3493,5069,10 plots x 2400 s standard tower,s3p_p47_tw_std_2400_1211

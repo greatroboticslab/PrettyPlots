@@ -1,0 +1,10 @@
+# typed in the original script from the run notes, not recomputed here
+# held-out labels guessed right (%), one training seed, 36 held-out jobs of 240
+series,never seen,seen minutes ago,seen a day ago,in view now
+no-memory guess (L),54.5,54.1,63.0,52.0
+simple memory rule,54.5,79.3,84.9,95.8
+no memory,52.8,56.3,55.7,85.3
+notebook,51.4,55.7,58.2,84.3
++ face lines in 24 slots,53.0,55.4,55.3,86.3
+"+ places from robot, standardized",51.0,62.8,69.3,86.5
++ one query per plant ahead,52.5,79.4,80.2,88.3

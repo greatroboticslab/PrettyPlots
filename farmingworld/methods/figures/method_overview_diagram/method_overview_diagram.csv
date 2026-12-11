@@ -1,0 +1,7 @@
+# typed in the original script from the run notes, not recomputed here
+# the script does not read this file: the same numbers are typed into its drawing text (lower left panel)
+# held-out labels guessed right (%), 36 whole jobs held out of 240, one training seed (job 88771)
+group,with_memory,no_memory,plain_guess
+seen minutes ago,79.4,56.3,
+seen a day ago,80.2,55.7,
+never seen (control),52.5,,54.5

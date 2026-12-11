@@ -1,0 +1,8 @@
+# typed in the original script from the run notes, not recomputed here
+# held-out labels guessed right (%), the 36 held-out jobs of 240, job 88763 (references from job 88655)
+series,never seen,seen minutes ago,seen a day ago,in view now
+no-memory guess (L),54.5,54.1,63.0,52.0
+simple memory rule,54.5,79.3,84.9,95.8
+"same network, no notebook",54.5,59.1,60.8,89.8
++ notebook lines (places in the plot),49.3,73.7,81.3,90.6
++ notebook lines with places from the robot,50.0,80.3,81.0,91.6
